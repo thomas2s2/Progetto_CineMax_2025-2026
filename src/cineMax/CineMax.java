@@ -56,7 +56,7 @@ public class CineMax {
                     System.out.println("Scelta non valida");
                 }
             }
-
+        }
 
     }
 }
