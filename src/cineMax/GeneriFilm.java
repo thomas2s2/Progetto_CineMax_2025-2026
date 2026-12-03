@@ -1,17 +1,19 @@
 package cineMax;
 
-public enum GeneriFilm {        //vedere se tenerli in inglese o metterli in italiano
-    Drama,
-    Biography,
-    Adventure,
-    Comedy,
-    Crime,
-    Action,
-    Film_Noir,
-    Horror,
-    Animation;
-    //.....
-
-
-
+public enum GeneriFilm {
+    AZIONE,
+    AVVENTURA,
+    ANIMAZIONE,
+    COMMEDIA,
+    DRAMMATICO,
+    HORROR,
+    THRILLER,
+    FANTASCIENZA,
+    FANTASY,
+    ROMANTICO,
+    GIALLO_POLIZIESCO,
+    DOCUMENTARIO,
+    MUSICAL,
+    GUERRA,
+    WESTERN
 }
