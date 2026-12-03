@@ -64,7 +64,7 @@ public class Encript_Password {
 
             int iterazioni = Integer.parseInt(parti[0]);
 
-            if(iterazioni < 1 || iterazioni >1000000){
+            if(iterazioni != ITERATIONS){
                 return false;
             }
 
