@@ -1,8 +1,14 @@
 package cineMax;
 
-public class Cliente extends Utente{
+import java.util.Date;
 
-    public Cliente(String nome, String cognome, String username, String password, String dataNascita, String luogoDomicilio){
+public class Cliente extends Utente{
+    String email;
+    String numeroTelefono;
+
+    public Cliente(String nome, String cognome, String username, String password, Date dataNascita, String luogoDomicilio, String email, String numeroTelefono){
         super(nome,cognome,username,password,dataNascita,luogoDomicilio);
+        this.email = email;
+        this.numeroTelefono = numeroTelefono;
     }
 }

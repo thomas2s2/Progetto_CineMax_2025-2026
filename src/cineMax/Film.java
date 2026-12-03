@@ -1,7 +1,7 @@
 package cineMax;
 
 public class Film {
-    private String filmId;
+    private int filmId;
     private String titoloFilm;
     private GeneriFilm genere;
     private String regista;
@@ -9,7 +9,7 @@ public class Film {
     private int durataMinuti;
     private int etaMinima;
 
-    public Film(String filmId, String titoloFilm, GeneriFilm genere, String regista, int anno, int durataMinuti, int etaMinima) {
+    public Film(int filmId, String titoloFilm, GeneriFilm genere, String regista, int anno, int durataMinuti, int etaMinima) {
         this.filmId=filmId;
         this.titoloFilm =titoloFilm;
         this.genere =genere;

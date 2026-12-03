@@ -1,15 +1,18 @@
 package cineMax;
+
+import java.util.Date;
+
 public class Utente {
     private String nome;
     private String cognome;
     private String username;
     private String password;        //devo vedere come metterlo
-    private String dataNascita;         //facoltativa
+    private Date dataNascita;         //facoltativa
     private String luogoDomicilio;
 
 
     //costruttore
-    public Utente(String nome, String cognome, String username, String password, String dataNascita, String luogoDomicilio){
+    public Utente(String nome, String cognome, String username, String password, Date dataNascita, String luogoDomicilio){
         this.nome = nome;
         this.cognome = cognome;
         this.username = username;
@@ -35,7 +38,7 @@ public class Utente {
         return password;
     }
 
-    public String getDataNascita(){
+    public Date getDataNascita(){
         return dataNascita;
     }
 
@@ -62,7 +65,7 @@ public class Utente {
         }
     }*/
 
-    public void dataNascita(String dataNascita){
+    public void setDataNascita(Date dataNascita){
         this.dataNascita = dataNascita;
     }
 
@@ -70,5 +73,20 @@ public class Utente {
         this.luogoDomicilio = luogoDomicilio;
     }
 
+    public boolean login(String username, String password) {
+        if (this.username.equals(username) && this.password.equals(password)) {
+            return true;
+        } else {
+            return false;
+        }
+    }
 
+    public void logout() {
+        this.username = null;
+        this.password = null; 
+    }
+    
+    public String getNomeCompleto() {
+        return nome + " " + cognome;
+    }
 }
